@@ -1,26 +1,63 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+	--background: #ffffff;
+	--foreground: #171717;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+	--color-background: var(--background);
+	--color-foreground: var(--foreground);
+	--font-sans: var(--font-playpen-sans);
+	--font-mono: var(--font-geist-mono);
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+	:root {
+		--background: #0a0a0a;
+		--foreground: #ededed;
+	}
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+	background: var(--background);
+	color: var(--foreground);
+	font-family: var(--font-short-stack), cursive;
+}
+
+.playpen-sans {
+	font-family: var(--font-playpen-sans), cursive;
+	font-optical-sizing: auto;
+	font-style: normal;
+}
+
+.playpen-sans-100 {
+	font-weight: 100;
+}
+.playpen-sans-200 {
+	font-weight: 200;
+}
+.playpen-sans-300 {
+	font-weight: 300;
+}
+.playpen-sans-400 {
+	font-weight: 400;
+}
+.playpen-sans-500 {
+	font-weight: 500;
+}
+.playpen-sans-600 {
+	font-weight: 600;
+}
+.playpen-sans-700 {
+	font-weight: 700;
+}
+.playpen-sans-800 {
+	font-weight: 800;
+}
+
+.short-stack-regular {
+	font-family: var(--font-short-stack), cursive;
+	font-weight: 400;
+	font-style: normal;
 }
