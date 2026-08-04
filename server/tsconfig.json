@@ -4,6 +4,7 @@
 		// File Layout
 		"rootDir": "./src",
 		"outDir": "./dist",
+		"moduleResolution": "nodenext",
 
 		// Environment Settings
 		// See also https://aka.ms/tsconfig/module
@@ -33,11 +34,12 @@
 
 		// Recommended Options
 		"strict": true,
-		"jsx": "react-jsx",
 		"verbatimModuleSyntax": true,
 		"isolatedModules": true,
 		"noUncheckedSideEffectImports": true,
 		"moduleDetection": "force",
 		"skipLibCheck": true
-	}
+	},
+	"include": ["src/**/*"],
+	"exclude": ["node_modules", "dist"]
 }

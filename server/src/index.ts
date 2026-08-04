@@ -1,8 +1,11 @@
 import express from "express";
-import dotenv from "dotenv";
+import "dotenv/config";
+import { toNodeHandler } from "better-auth/node";
+import { auth } from "./lib/auth.js";
 
-dotenv.config();
 const app = express();
+
+app.all("/api/auth/{*any}", toNodeHandler(auth));
 app.use(express.json());
 app.disable("x-powered-by");
 const PORT = process.env.PORT || 8081;
