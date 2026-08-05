@@ -15,6 +15,7 @@
 	"description": "",
 	"devDependencies": {
 		"@types/express": "^5.0.6",
+		"@types/multer": "^2.2.0",
 		"@types/node": "^26.1.2",
 		"@types/pg": "^8.20.4",
 		"prisma": "^7.9.1",
@@ -28,6 +29,8 @@
 		"cors": "^2.8.6",
 		"dotenv": "^17.4.2",
 		"express": "^5.2.1",
-		"pg": "^8.22.0"
+		"multer": "^2.2.0",
+		"pg": "^8.22.0",
+		"zod": "^4.4.3"
 	}
 }
